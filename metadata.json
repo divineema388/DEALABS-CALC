@@ -1,0 +1,6 @@
+{
+  "name": "Calculator",
+  "description": "A tactile precision standard and scientific calculator with live expression preview and calculation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

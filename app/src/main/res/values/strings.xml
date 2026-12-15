@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_scientific_mode">Toggle scientific functions</string>
+    <string name="cd_theme_toggle">Toggle light or dark theme</string>
+    <string name="cd_backspace">Backspace</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_clear_history">Clear history</string>
+    <string name="cd_close_history">Close history</string>
+    <string name="label_history_title">History</string>
+    <string name="label_history_empty">No calculations yet</string>
+    <string name="label_history_empty_tip">Completed calculations will appear here. Tap any entry to reuse it.</string>
+    <string name="label_copied">Copied to clipboard</string>
+    <string name="label_deg">DEG</string>
+    <string name="label_rad">RAD</string>
+    <string name="label_sci">SCI</string>
+    <string name="label_std">STD</string>
+    <string name="error_divide_by_zero">Cannot divide by zero</string>
+    <string name="error_domain">Math domain error</string>
+    <string name="error_invalid">Invalid expression</string>
+    <string name="error_overflow">Value out of range</string>
+</resources>
